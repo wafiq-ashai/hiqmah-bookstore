@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.main-container {
+    max-width: 1270px;
+    min-height: 900px;
+    background-color: #FAFAFA;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+  "header"
+  "filters"
+  "main";
+}
+
+.header {
+    grid-area: header;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+
+}
+
+.store-name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+}
+
+.search-bar input {
+    padding: 8px 12px;
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.search-bar button {
+    padding: 8px 16px;
+    border: none;
+    background-color: #E2E8F0;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.filter-menu {
+    grid-area: filters;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #E2E8F0;
+    background-color: white;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background-color: #E2E8F0; 
+    font-weight: bold;
+}
+
+.books-container {
+    grid-area: main;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.book-image {
+    height: 367px;
+    background-color: #F8F9FA;
+    
+}
+
+.book-image img {
+    height: 367px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.book-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.book-title {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.book-author {
+    font-size: 14px;
+    color: #555; 
+}
+
+.book-category {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #777;
+}
+
+.book-price {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.book-rating {
+    color: #FFD700;
+    font-size: 14px;
+}
+
+.book-card.featured::before {
+  content: "Featured";
+  background-color: #FFD700;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 0 0 8px 0;
+
+}
+
+.fiqh { color: #1E3A8A; }
+.aqeedah { color: #92400E; }   
+.tafseer { color: #065F46; }   
+.hadith { color: #9D174D; }    
+.seerah { color: #7C2D12; }    
